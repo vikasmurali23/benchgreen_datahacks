@@ -1,0 +1,8 @@
+epa_chemical_id,canonical_name,cas_number,hazard_class,disposal_guidance,waste_category,regulatory_notes
+DTXSID9020584,Ethanol,64-17-5,Flammable Liquid,Dilute and drain if <24%; otherwise flammable waste,flammable,F003 listed waste if spent solvent
+DTXSID2021781,Isopropanol,67-63-0,Flammable Liquid,Flammable waste container,flammable,F003 listed waste if spent solvent
+DTXSID8020273,Chloroform,67-66-3,Toxic/Suspected Carcinogen,Halogenated solvent waste; never drain,halogenated_solvent,U044 RCRA listed hazardous waste
+DTXSID5020868,Phenol,108-95-2,Corrosive/Toxic,Organic waste container; corrosive PPE required,toxic_organic,U188 RCRA listed hazardous waste
+DTXSID3020580,EDTA,60-00-4,Low Hazard,Drain disposal generally acceptable,drain_ok,Check local regulations
+DTXSID2021204,DMSO,67-68-5,Skin Penetrant,Organic waste or drain if no contaminants,organic_or_drain,Carrier risk; check contaminant status
+DTXSID5042240,Guanidinium Thiocyanate,593-84-0,Toxic,Toxic waste; do NOT mix with bleach — generates HCN,toxic,Never mix with hypochlorite

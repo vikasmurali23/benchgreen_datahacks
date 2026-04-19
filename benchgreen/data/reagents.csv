@@ -1,0 +1,22 @@
+raw_name,canonical_name,category,hazard_level,epa_chemical_id,notes
+ethanol,Ethanol,reagent,low,DTXSID9020584,Flammable; common solvent
+isopropanol,Isopropanol,reagent,low,DTXSID2021781,Flammable
+chloroform,Chloroform,reagent,high,DTXSID8020273,Toxic; suspected carcinogen
+phenol,Phenol,reagent,high,DTXSID5020868,Corrosive; toxic
+tris-hcl,Tris-HCl,reagent,low,,Buffer
+edta,EDTA,reagent,low,DTXSID3020580,Chelating agent
+proteinase k,Proteinase K,reagent,low,,Enzyme; cold chain
+rnase a,RNase A,reagent,low,,Enzyme
+taq polymerase,Taq Polymerase,reagent,low,,Enzyme; cold chain
+dntps,dNTPs,reagent,low,,Nucleotides; cold chain
+mgcl2,MgCl2,reagent,low,,PCR buffer component
+dmso,DMSO,reagent,medium,DTXSID2021204,Skin penetrant; carrier
+betaine,Betaine,reagent,low,,PCR enhancer
+spri beads,SPRI Beads,reagent,low,,Magnetic bead cleanup
+ampure xp,AMPure XP,reagent,low,,SPRI bead product
+nuclease-free water,Nuclease-Free Water,reagent,low,,
+lysis buffer,Lysis Buffer,reagent,medium,,Often contains guanidinium
+binding buffer,Binding Buffer,reagent,medium,,Often contains guanidinium
+wash buffer,Wash Buffer,reagent,low,,
+elution buffer,Elution Buffer,reagent,low,,
+guanidinium thiocyanate,Guanidinium Thiocyanate,reagent,high,DTXSID5042240,Toxic; do not mix with bleach
