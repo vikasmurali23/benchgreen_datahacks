@@ -1,0 +1,30 @@
+DNA Extraction Protocol (Silica Column Method)
+===============================================
+
+1. Sample Lysis
+   - Add 200 µL Lysis Buffer to sample tube
+   - Add 20 µL Proteinase K
+   - Incubate at 56°C for 30 minutes using Heat Block
+
+2. Binding
+   - Add 200 µL Binding Buffer
+   - Transfer to Spin Column placed in collection tube
+
+3. Wash Step 1
+   - Add 500 µL Wash Buffer
+   - Centrifuge at 8,000 x g for 1 minute
+   - Discard flow-through
+
+4. Wash Step 2
+   - Add 500 µL Wash Buffer
+   - Centrifuge at 8,000 x g for 1 minute
+   - Discard flow-through
+
+5. Elution
+   - Transfer column to clean 1.5 mL tube
+   - Add 50 µL Elution Buffer
+   - Centrifuge at 8,000 x g for 1 minute
+
+6. Quantification
+   - Measure A260/A280 on NanoDrop
+   - Target: A260/A280 > 1.8

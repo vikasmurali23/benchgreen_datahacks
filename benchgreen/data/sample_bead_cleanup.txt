@@ -1,0 +1,40 @@
+AMPure XP Bead Cleanup Protocol
+================================
+
+1. Bead Addition
+   - Allow AMPure XP beads to reach room temperature (≥30 min)
+   - Vortex bead stock vigorously
+   - Add 0.8x volume AMPure XP beads to PCR product in 1.5 mL tube
+   - Pipette mix 10x
+
+2. Binding Incubation
+   - Incubate at room temperature for 5 minutes
+   - SPRI Beads bind DNA fragments ≥ ~200 bp
+
+3. Magnetic Separation
+   - Place tube on Magnetic Rack
+   - Wait until solution is clear (~2 minutes)
+   - Remove supernatant without disturbing pellet
+
+4. Ethanol Wash 1
+   - Add 200 µL fresh 80% Ethanol
+   - Incubate 30 sec on Magnetic Rack
+   - Remove ethanol
+
+5. Ethanol Wash 2
+   - Repeat Ethanol wash as above
+
+6. Drying
+   - Leave tube open on Magnetic Rack for 10 minutes
+   - Do not over-dry (beads will crack)
+
+7. Elution
+   - Remove tube from magnet
+   - Add 30 µL Nuclease-Free Water
+   - Pipette mix 10x
+   - Incubate 2 min at room temperature
+   - Return to Magnetic Rack, wait until clear
+   - Transfer supernatant to fresh 1.5 mL tube
+
+8. Quantification
+   - Measure concentration on NanoDrop

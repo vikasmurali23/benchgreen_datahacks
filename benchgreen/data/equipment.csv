@@ -1,0 +1,23 @@
+raw_name,canonical_name,category,shared_resource,notes
+thermocycler,Thermocycler,equipment,true,Book in advance; limited availability
+pcr machine,Thermocycler,equipment,true,Alias for thermocycler
+magnetic rack,Magnetic Rack,equipment,false,
+magnetic stand,Magnetic Rack,equipment,false,Alias
+centrifuge,Centrifuge,equipment,true,High-speed or microcentrifuge
+microcentrifuge,Centrifuge,equipment,true,
+nanodrop,NanoDrop,equipment,true,Spectrophotometer
+spectrophotometer,NanoDrop,equipment,true,
+gel electrophoresis system,Gel System,equipment,true,
+agarose gel,Gel System,equipment,true,
+vortex,Vortex Mixer,equipment,false,
+vortex mixer,Vortex Mixer,equipment,false,
+heat block,Heat Block,equipment,false,
+water bath,Water Bath,equipment,true,
+tube rotator,Tube Rotator,equipment,false,
+fume hood,Fume Hood,equipment,true,Required for chloroform/phenol
+biosafety cabinet,Biosafety Cabinet,equipment,true,
+pipettes,Pipettes,equipment,false,
+multichannel pipette,Multichannel Pipette,equipment,false,
+plate reader,Plate Reader,equipment,true,
+bioanalyzer,Bioanalyzer,equipment,true,Fragmentation analysis
+tapestation,TapeStation,equipment,true,Fragmentation analysis

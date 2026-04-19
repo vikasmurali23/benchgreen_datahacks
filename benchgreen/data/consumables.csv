@@ -1,0 +1,19 @@
+raw_name,canonical_name,category,waste_stream,notes
+microcentrifuge tube,1.5mL Tube,consumable,biohazard,
+eppendorf tube,1.5mL Tube,consumable,biohazard,Eppendorf brand alias
+1.5ml tube,1.5mL Tube,consumable,biohazard,
+2ml tube,2mL Tube,consumable,biohazard,
+pcr tube,PCR Tube,consumable,biohazard,
+pcr strip,PCR Strip,consumable,biohazard,
+96-well plate,96-Well Plate,consumable,biohazard,
+384-well plate,384-Well Plate,consumable,biohazard,
+spin column,Spin Column,consumable,biohazard,Often contains silica membrane
+filter tip,Filter Tip,consumable,biohazard,
+pipette tip,Pipette Tip,consumable,biohazard,
+serological pipette,Serological Pipette,consumable,biohazard,
+nitrile gloves,Nitrile Gloves,consumable,general,PPE
+parafilm,Parafilm,consumable,general,
+aluminum seal,Aluminum Seal,consumable,general,For plates
+optical adhesive film,Optical Adhesive Film,consumable,general,qPCR plates
+agarose gel slab,Agarose Gel,consumable,biohazard,Contains ethidium bromide potentially
+gel loading tip,Gel Loading Tip,consumable,biohazard,
